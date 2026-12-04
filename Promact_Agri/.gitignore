@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+models/
+*.gguf
+*.safetensors
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+models/
+*.zip

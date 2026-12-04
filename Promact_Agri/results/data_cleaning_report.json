@@ -1,0 +1,22 @@
+{
+  "cleaning_stats": {
+    "raw_total": 453,
+    "removed_banned_chemicals": 12,
+    "removed_exact_duplicates": 257,
+    "removed_near_duplicates": 63,
+    "final_clean_total": 121
+  },
+  "splits": {
+    "train_examples": 120,
+    "val_examples": 22,
+    "test_100_examples": 100
+  },
+  "contamination_check": {
+    "train_unique_queries": 60,
+    "test_total_items": 100,
+    "exact_overlap_count": 0,
+    "high_similarity_overlap_ge_0_90": 0,
+    "max_char3gram_cosine_similarity": 0.8983,
+    "status": "PASS - ZERO CONTAMINATION"
+  }
+}

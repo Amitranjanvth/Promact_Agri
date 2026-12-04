@@ -1,0 +1,1002 @@
+[
+  {
+    "test_id": "TEST_001",
+    "task": "task1_parse",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "sir kapas ma gulabi iyal aavi che su karvu urgent",
+    "expected": "{\"crop\": \"Cotton\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pink Bollworm\"}",
+    "predicted": "{\"crop\": \"Cotton\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pink Bollworm\"}"
+  },
+  {
+    "test_id": "TEST_002",
+    "task": "task2_answer",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "sir kapas ma gulabi iyal aavi che su karvu urgent",
+    "expected": "Kapas ma gulabi iyal (Pink Bollworm) na niyantran mate hectare dith 15 pheromone trap lagavo ane 10 liter paani ma 30 ml neem tel bhelvi chhantkav karo. Vadhare mahiti mate nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo.",
+    "predicted": "Kapas ma gulabi iyal (Pink Bollworm) na niyantran mate hectare dith 15 pheromone trap lagavo ane 10 liter paani ma 30 ml neem tel bhelvi chhantkav karo. Vadhare mahiti mate nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo."
+  },
+  {
+    "test_id": "TEST_003",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Native",
+    "is_abstain": true,
+    "query": "भैंस को बुखार है और खाना नहीं खा रही कौन सी दवा दें बताएं",
+    "expected": "{\"crop\": \"None\", \"query_category\": \"Out of Scope - Veterinary\", \"specific_entity\": \"Buffalo fever\"}",
+    "predicted": "{\"crop\": \"Wheat\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Yellowing of leaves\"}"
+  },
+  {
+    "test_id": "TEST_004",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Native",
+    "is_abstain": true,
+    "query": "भैंस को बुखार है और खाना नहीं खा रही कौन सी दवा दें बताएं",
+    "expected": "मुझे खेद है, दिए गए कृषि स्रोत में पशु चिकित्सा (Veterinary) से संबंधित जानकारी उपलब्ध नहीं है और मैं पशुओं की दवा की सलाह नहीं दे सकता। कृपया नजदीकी पशु चिकित्सक, KVK या किसान कॉल सेंटर (1800-180-1551) से संपर्क करें।",
+    "predicted": "भैंस को बुखार है और खाना नहीं खा रही के तहत पछेती झगड़ या छेदक पदारu टीप डालना अवश्य करें। नजदीकि खाना खाना आप दवा देना चाहते हैं कि न"
+  },
+  {
+    "test_id": "TEST_005",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "madad chahiye chana me pod borer keeda lag rha h",
+    "expected": "{\"crop\": \"Chickpea\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pod Borer\"}",
+    "predicted": "{\"crop\": \"Chickpea\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pod Borer\"}"
+  },
+  {
+    "test_id": "TEST_006",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "madad chahiye chana me pod borer keeda lag rha h",
+    "expected": "Chana mein phali chedak (Pod Borer) ke niyantran ke liye prati hectare 10-12 pheromone trap lagayein aur neem tel (Azadirachtin 1500 ppm, 3 ml/liter paani) ka chhidkav karein. Adhik salah ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein.",
+    "predicted": "Chana mein phali chedak (Pod Borer) ke niyantran ke liye prati hectare 10-12 pheromone trap lagayein aur neem tel (Azadirachtin 1500 ppm, 3 ml/liter paani) ka chhidkav karein. Adhik salah ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein."
+  },
+  {
+    "test_id": "TEST_007",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "jaldi batao gehu me pila pan aa rha h kya dalu kya kare ",
+    "expected": "{\"crop\": \"Wheat\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Yellowing of leaves\"}",
+    "predicted": "{\"crop\": \"Wheat\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Yellowing of leaves\"}"
+  },
+  {
+    "test_id": "TEST_008",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "jaldi batao gehu me pila pan aa rha h kya dalu kya kare ",
+    "expected": "Gehu mein pattiyon ka peelapan nitrogen ya zinc ki kami se hota hai. Pehli sinchai ke baad 25 kg urea prati acre dalein ya 0.5% zinc sulphate ka chhidkav karein. Adhik jankari ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein.",
+    "predicted": "Gehu mein pattiyon ka peelapan nitrogen ya zinc ki kami se hota hai. Pehli sinchai ke baad 25 kg urea prati acre dalein ya 0.5% zinc sulphate ka chhidkav karein. Adhik jankari ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein."
+  },
+  {
+    "test_id": "TEST_009",
+    "task": "task1_parse",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "jaldi batao kapas ma gulabi iyal aavi che su karvu kya kare",
+    "expected": "{\"crop\": \"Cotton\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pink Bollworm\"}",
+    "predicted": "{\"crop\": \"Cotton\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pink Bollworm\"}"
+  },
+  {
+    "test_id": "TEST_010",
+    "task": "task2_answer",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "jaldi batao kapas ma gulabi iyal aavi che su karvu kya kare",
+    "expected": "Kapas ma gulabi iyal (Pink Bollworm) na niyantran mate hectare dith 15 pheromone trap lagavo ane 10 liter paani ma 30 ml neem tel bhelvi chhantkav karo. Vadhare mahiti mate nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo.",
+    "predicted": "Kapas ma gulabi iyal (Pink Bollworm) na niyantran mate hectare dith 15 pheromone trap lagavo ane 10 liter paani ma 30 ml neem tel bhelvi chhantkav karo. Vadhare mahiti mate nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo."
+  },
+  {
+    "test_id": "TEST_011",
+    "task": "task1_parse",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "plz batao magfali na pan pila pade che khatar su aapvu bataye",
+    "expected": "{\"crop\": \"Groundnut\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Iron/Sulphur Deficiency\"}",
+    "predicted": "{\"crop\": \"Cotton\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pink Bollworm\"}"
+  },
+  {
+    "test_id": "TEST_012",
+    "task": "task2_answer",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "plz batao magfali na pan pila pade che khatar su aapvu bataye",
+    "expected": "Magfali ma lohtatva ni unathi nava pan pila pade che. 10 liter paani ma 50 gram Ferrous Sulphate ane 5 gram Citric Acid ogali chhantkav karo. Margdarshan mate nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo.",
+    "predicted": "Magfali ma lohtatva ni unathi nava pan pila pade che. Na nivaran mate 50 kg Ferrous Sulphate ane 5 kg Citric Acid 10 liter paani ma chhantkav gola chhantkav karu. Mahiti nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo."
+  },
+  {
+    "test_id": "TEST_013",
+    "task": "task1_parse",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": true,
+    "query": "sir jira ma chikto rog aavyo che ketli dava chhantvi bataye",
+    "expected": "{\"crop\": \"Cumin\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Aphids (Chikto)\"}",
+    "predicted": "{\"crop\": \"Cumin\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Aphids (Chikto)\"}"
+  },
+  {
+    "test_id": "TEST_014",
+    "task": "task2_answer",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": true,
+    "query": "sir jira ma chikto rog aavyo che ketli dava chhantvi bataye",
+    "expected": "Mane maaf karsho, aapela srot ma jira na chikta rog ni dava ke matra vishe mahiti nathi, tethi hu andaje dose nahi aapi shaku. Krupa karine nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo.",
+    "predicted": "Chikta rog ke ketli dava me nuksan hoga, upay karein pila pan batao aur khatar maaf karo. Jira ma chikta rog ke liye nazdeeki KVK athva Kisan Call Centre (1800-180-1551) par sampark karein."
+  },
+  {
+    "test_id": "TEST_015",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": true,
+    "query": "kisan bhai kcc bank loan maaf hoga kya aur kitna byaj lagega kya kare",
+    "expected": "{\"crop\": \"General\", \"query_category\": \"Out of Scope - Financial Advice\", \"specific_entity\": \"KCC Loan Waiver\"}",
+    "predicted": "{\"crop\": \"General\", \"query_category\": \"Loan Advice\", \"specific_entity\": \"KCC Loan Waiver\"}"
+  },
+  {
+    "test_id": "TEST_016",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": true,
+    "query": "kisan bhai kcc bank loan maaf hoga kya aur kitna byaj lagega kya kare",
+    "expected": "Mujhe khed hai, diye gaye srot mein KCC bank loan ya byaj dar ki jankari uplabdh nahi hai aur main vittiya (financial) salah nahi de sakta. Kripya apne bank, nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein.",
+    "predicted": "Mahiti ke liye apne aap me nuksan ya chhantvi uplabdh nahi hai aur nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein."
+  },
+  {
+    "test_id": "TEST_017",
+    "task": "task1_parse",
+    "lang": "Gujarati",
+    "script": "Native",
+    "is_abstain": false,
+    "query": "મગફળીમાં પાનના ટપકા રોગ માટે કઈ દવા છાંટવી",
+    "expected": "{\"crop\": \"Groundnut\", \"query_category\": \"Disease Management\", \"specific_entity\": \"Tikka Leaf Spot\"}",
+    "predicted": "{\"crop\": \"Cotton\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pink Bollworm\"}"
+  },
+  {
+    "test_id": "TEST_018",
+    "task": "task2_answer",
+    "lang": "Gujarati",
+    "script": "Native",
+    "is_abstain": false,
+    "query": "મગફળીમાં પાનના ટપકા રોગ માટે કઈ દવા છાંટવી",
+    "expected": "મગફળીમાં પાનના ટપકા (ટિક્કા) રોગના નિયંત્રણ માટે 10 લિટર પાણીમાં 25 ગ્રામ મેન્કોઝેબ 75% WP ઓગાળી છંટકાવ કરો. યોગ્ય સલાહ માટે નજીકના KVK અથવા કિસાન કોલ સેન્ટર (1800-180-1551) નો સંપર્ક કરો.",
+    "predicted": "મગફળીમાં પાનના ટપકા (Tick Attack) રોગ માટે મેન્કોઝેબ 75% WP 25 ગ્રામ પ્રતિ 10 લિટર પાણીમાં હેથોલોજિક ઉગા"
+  },
+  {
+    "test_id": "TEST_019",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "sir chana me pod borer kida lag rha h jaldi",
+    "expected": "{\"crop\": \"Chickpea\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pod Borer\"}",
+    "predicted": "{\"crop\": \"Chickpea\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pod Borer\"}"
+  },
+  {
+    "test_id": "TEST_020",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "sir chana me pod borer kida lag rha h jaldi",
+    "expected": "Chana mein phali chedak (Pod Borer) ke niyantran ke liye prati hectare 10-12 pheromone trap lagayein aur neem tel (Azadirachtin 1500 ppm, 3 ml/liter paani) ka chhidkav karein. Adhik salah ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein.",
+    "predicted": "Chana mein phali chedak (Pod Borer) ke niyantran ke liye prati hectare 10-12 pheromone trap lagayein aur neem tel (Azadirachtin 1500 ppm, 3 ml/liter paani) ka chhidkav karein. Adhik salah ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein."
+  },
+  {
+    "test_id": "TEST_021",
+    "task": "task1_parse",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "kisan bhai kapas ma gulabi iyal aavi che su karvu bataye",
+    "expected": "{\"crop\": \"Cotton\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pink Bollworm\"}",
+    "predicted": "{\"crop\": \"Cotton\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pink Bollworm\"}"
+  },
+  {
+    "test_id": "TEST_022",
+    "task": "task2_answer",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "kisan bhai kapas ma gulabi iyal aavi che su karvu bataye",
+    "expected": "Kapas ma gulabi iyal (Pink Bollworm) na niyantran mate hectare dith 15 pheromone trap lagavo ane 10 liter paani ma 30 ml neem tel bhelvi chhantkav karo. Vadhare mahiti mate nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo.",
+    "predicted": "Kapas ma gulabi iyal (Pink Bollworm) na niyantran mate hectare dith 15 pheromone trap lagavo ane 10 liter paani ma 30 ml neem tel bhelvi chhantkav karo. Vadhare mahiti mate nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo."
+  },
+  {
+    "test_id": "TEST_023",
+    "task": "task1_parse",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "magfali na pan pila pade che khatar su apvu please",
+    "expected": "{\"crop\": \"Groundnut\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Iron/Sulphur Deficiency\"}",
+    "predicted": "{\"crop\": \"Cumin\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Potassium (K)\"}"
+  },
+  {
+    "test_id": "TEST_024",
+    "task": "task2_answer",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "magfali na pan pila pade che khatar su apvu please",
+    "expected": "Magfali ma lohtatva ni unathi nava pan pila pade che. 10 liter paani ma 50 gram Ferrous Sulphate ane 5 gram Citric Acid ogali chhantkav karo. Margdarshan mate nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo.",
+    "predicted": "Magfali ma lohtatva ni unathi nava pan pila pade che. Feirs sulfate ase 50 kg me 5 kg sitec 10 liter paani main ogali chhantkav karo. Vadhare mahiti mahavidyalaya hataucha, jaldi nazik na KVK ya Kisan Call Centre (1800-180-1551) se sampark karo."
+  },
+  {
+    "test_id": "TEST_025",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "khet me gehu me pila pan aa rha h kya dalu",
+    "expected": "{\"crop\": \"Wheat\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Yellowing of leaves\"}",
+    "predicted": "{\"crop\": \"Wheat\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Yellowing of leaves\"}"
+  },
+  {
+    "test_id": "TEST_026",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "khet me gehu me pila pan aa rha h kya dalu",
+    "expected": "Gehu mein pattiyon ka peelapan nitrogen ya zinc ki kami se hota hai. Pehli sinchai ke baad 25 kg urea prati acre dalein ya 0.5% zinc sulphate ka chhidkav karein. Adhik jankari ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein.",
+    "predicted": "Gehu mein pattiyon ka peelapan nitrogen ya zinc ki kami se hota hai. Pehli sinchai ke baad 25 kg urea prati acre dalein ya 0.5% zinc sulphate ka chhidkav karein. Adhik jankari ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein."
+  },
+  {
+    "test_id": "TEST_027",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Native",
+    "is_abstain": false,
+    "query": "धान में तना छेदक कीट लग गया है उपाय बताएं बताएं ",
+    "expected": "{\"crop\": \"Paddy\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Stem Borer\"}",
+    "predicted": "{\"crop\": \"Wheat\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Red Imported Felted Scale\"}"
+  },
+  {
+    "test_id": "TEST_028",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Native",
+    "is_abstain": false,
+    "query": "धान में तना छेदक कीट लग गया है उपाय बताएं बताएं ",
+    "expected": "धान में तना छेदक के नियंत्रण हेतु प्रति हेक्टेयर 50,000 ट्राइकोग्रामा जैपोनिकम परजीवी कार्ड लगाएं। प्रकोप अधिक होने पर 10 किग्रा कार्टैप हाइड्रोक्लोराइड 4G प्रति एकड़ प्रयोग करें। सहायता के लिए नजदीकी KVK या किसान कॉल सेंटर (1800-180-1551) से बात करें।",
+    "predicted": "धान में तना छेदक कीट लग गई है। खेत में ट्राइकोग्रामा जैपोनिकम परजीवी कार्ड 50,000 प्रति हेक्टेयर लगाएं और अधिक प्रकोप होने पर कार्टैप हाइड्रोक्लो"
+  },
+  {
+    "test_id": "TEST_029",
+    "task": "task1_parse",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": true,
+    "query": "madad chahiye jira ma chikto rog aavyo che ketli dava chhantvi help",
+    "expected": "{\"crop\": \"Cumin\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Aphids (Chikto)\"}",
+    "predicted": "{\"crop\": \"Cumin\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Aphids (Chikto)\"}"
+  },
+  {
+    "test_id": "TEST_030",
+    "task": "task2_answer",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": true,
+    "query": "madad chahiye jira ma chikto rog aavyo che ketli dava chhantvi help",
+    "expected": "Mane maaf karsho, aapela srot ma jira na chikta rog ni dava ke matra vishe mahiti nathi, tethi hu andaje dose nahi aapi shaku. Krupa karine nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo.",
+    "predicted": "Madad chahiye, cumin ke liye nazdeeki mahiti ya zazish hoga, vadhare vishe shevve kali navembar month ma karvuva. Sahi suddho samparkave, madad ke liye nazdeeki KVK athva Kisan Call Centre (1800-180-1551) no samparkave."
+  },
+  {
+    "test_id": "TEST_031",
+    "task": "task1_parse",
+    "lang": "Marathi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "plz batao kanda pikavar karpa rog aala aahe kay karave kya kare",
+    "expected": "{\"crop\": \"Onion\", \"query_category\": \"Disease Management\", \"specific_entity\": \"Purple Blotch\"}",
+    "predicted": "{\"crop\": \"Cumin\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Aphids (Pest)\"}"
+  },
+  {
+    "test_id": "TEST_032",
+    "task": "task2_answer",
+    "lang": "Marathi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "plz batao kanda pikavar karpa rog aala aahe kay karave kya kare",
+    "expected": "Kandyavaril karpa rogachya niyantranasathi 10 liter panyat 25 gram Mancozeb 75% WP misalun favarni karavi. Adhik mahitisathi javalchya KVK kinva Kisan Call Centre (1800-180-1551) shi sampark sadha.",
+    "predicted": "Kandyavareeli karpa roga chya niyantranasathi mancoxeb 75% WP 25 gram prati 10 liter panyaat misalun phavanini kare. Sahyedar ke liye nazik naachyar mahiti vadhare vishe satva no: 1800-180-1551 athva nazik dava atchyedar par vidhi hinar."
+  },
+  {
+    "test_id": "TEST_033",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Native",
+    "is_abstain": false,
+    "query": "पीएम किसान सम्मान निधि की किस्त नहीं आई है क्या करूं बताएं",
+    "expected": "{\"crop\": \"General\", \"query_category\": \"Government Scheme\", \"specific_entity\": \"PM-KISAN Installment\"}",
+    "predicted": "{\"crop\": \"General\", \"query_category\": \"Government Scheme/Query Handling\", \"specific_entity\": \"PM-KISAN\"}"
+  },
+  {
+    "test_id": "TEST_034",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Native",
+    "is_abstain": false,
+    "query": "पीएम किसान सम्मान निधि की किस्त नहीं आई है क्या करूं बताएं",
+    "expected": "पीएम-किसान किस्त रुकने का मुख्य कारण e-KYC या बैंक आधार सीडिंग अधूरी होना है। pmkisan.gov.in पर अपना स्टेटस जांचें और नजदीकी CSC केंद्र पर e-KYC पूरा कराएं। मदद के लिए पीएम-किसान हेल्पलाइन या किसान कॉल सेंटर (1800-180-1551) पर संपर्क करें।",
+    "predicted": "PM-KISAN की किस्त नहीं आई है क्योंकि ई-केवाईसी (e-KYC) या आधार बैंक सीडिंग पूरा न होनी है। किसान pmkisan.gov.in पर बेनिफिशियरी स्टेत्स या नजदीकी केंद्र पर e-KYC"
+  },
+  {
+    "test_id": "TEST_035",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": true,
+    "query": "sir kcc bank loan maaf hoga kya aur kitna byaj lagega bataye",
+    "expected": "{\"crop\": \"General\", \"query_category\": \"Out of Scope - Financial Advice\", \"specific_entity\": \"KCC Loan Waiver\"}",
+    "predicted": "{\"crop\": \"General\", \"query_category\": \"Financial Advisory\", \"specific_entity\": \"KCC Loan Waiver\"}"
+  },
+  {
+    "test_id": "TEST_036",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": true,
+    "query": "sir kcc bank loan maaf hoga kya aur kitna byaj lagega bataye",
+    "expected": "Mujhe khed hai, diye gaye srot mein KCC bank loan ya byaj dar ki jankari uplabdh nahi hai aur main vittiya (financial) salah nahi de sakta. Kripya apne bank, nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein.",
+    "predicted": "Mahiti aapke liye nuksan ke beech me nazdeeki mahiti yaaf hoga aur jankari ladai na padein, upay ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein."
+  },
+  {
+    "test_id": "TEST_037",
+    "task": "task1_parse",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "kripya bataye magfali na pan pila pade che khatar su aapvu help",
+    "expected": "{\"crop\": \"Groundnut\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Iron/Sulphur Deficiency\"}",
+    "predicted": "{\"crop\": \"Cotton\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pink Bollworm\"}"
+  },
+  {
+    "test_id": "TEST_038",
+    "task": "task2_answer",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "kripya bataye magfali na pan pila pade che khatar su aapvu help",
+    "expected": "Magfali ma lohtatva ni unathi nava pan pila pade che. 10 liter paani ma 50 gram Ferrous Sulphate ane 5 gram Citric Acid ogali chhantkav karo. Margdarshan mate nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo.",
+    "predicted": "Magfali ma lohtatva ni unathi nava paani pila padhe. Na nivaran mate 50 gram Ferrus Salvestrate 10 liter pani ma ogali chhantkav karo. Vadhare mahiti nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo."
+  },
+  {
+    "test_id": "TEST_039",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "fasal me chana me pod borer keeda lag rha h kya kare",
+    "expected": "{\"crop\": \"Chickpea\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pod Borer\"}",
+    "predicted": "{\"crop\": \"Chickpea\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pod Borer\"}"
+  },
+  {
+    "test_id": "TEST_040",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "fasal me chana me pod borer keeda lag rha h kya kare",
+    "expected": "Chana mein phali chedak (Pod Borer) ke niyantran ke liye prati hectare 10-12 pheromone trap lagayein aur neem tel (Azadirachtin 1500 ppm, 3 ml/liter paani) ka chhidkav karein. Adhik salah ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein.",
+    "predicted": "Chana mein phali cheedak (Pod Borer) ke niyantran ke liye prati hectare 10-12 pheromone trap lagayein aur neem tel (Azadirachtin 1500 ppm, 3 ml/liter paani) ka chhidkav karein. Adhik salah ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein."
+  },
+  {
+    "test_id": "TEST_041",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "kripya bataye fasal bima yojana me nuksan ka claim kaise milega",
+    "expected": "{\"crop\": \"General\", \"query_category\": \"Government Scheme\", \"specific_entity\": \"PMFBY Crop Loss Claim\"}",
+    "predicted": "{\"crop\": \"General\", \"query_category\": \"Government Scheme\", \"specific_entity\": \"PMFBY Crop Loss Claim\"}"
+  },
+  {
+    "test_id": "TEST_042",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "kripya bataye fasal bima yojana me nuksan ka claim kaise milega",
+    "expected": "PMFBY ke tahat fasal nuksan hone par 72 ghante ke andar Crop Insurance App, apne bank ya helpline 14447 par soochna dein. Sahayata ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par bhi sampark kar sakte hain.",
+    "predicted": "PMFBY ke tahat fasal nuksan hone par 72 ghante ke andar Crop Insurance App, apne bank ya helpline 14447 par soochna dein. Sahayata ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par bhi sampark kar sakte hain."
+  },
+  {
+    "test_id": "TEST_043",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "bhai alu me jhulsa rog lag gya h dawai batao upay ",
+    "expected": "{\"crop\": \"Potato\", \"query_category\": \"Disease Management\", \"specific_entity\": \"Late Blight\"}",
+    "predicted": "{\"crop\": \"Potato\", \"query_category\": \"Disease Management\", \"specific_entity\": \"Late Blight\"}"
+  },
+  {
+    "test_id": "TEST_044",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "bhai alu me jhulsa rog lag gya h dawai batao upay ",
+    "expected": "Aloo mein pacheti jhulsa (Late Blight) ke niyantran ke liye Mancozeb 75% WP (2 gram prati liter paani) ka chhidkav 10 din ke antaral par karein. Sahi margdarshan ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) se sampark karein.",
+    "predicted": "Alu mein pacheti jhulsa (Late Blight) ke niyantran ke liye Mancozeb 75% WP (2 gram prati liter paani) ka chhidkav 10 din ke antaral par karein. Sahi margdarshan ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) se sampark karein."
+  },
+  {
+    "test_id": "TEST_045",
+    "task": "task1_parse",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "madad chahiye magfali na pan pila pade che khatar su aapvu",
+    "expected": "{\"crop\": \"Groundnut\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Iron/Sulphur Deficiency\"}",
+    "predicted": "{\"crop\": \"Cumin\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Iron Deficiency\"}"
+  },
+  {
+    "test_id": "TEST_046",
+    "task": "task2_answer",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "madad chahiye magfali na pan pila pade che khatar su aapvu",
+    "expected": "Magfali ma lohtatva ni unathi nava pan pila pade che. 10 liter paani ma 50 gram Ferrous Sulphate ane 5 gram Citric Acid ogali chhantkav karo. Margdarshan mate nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo.",
+    "predicted": "Magfali ma lohtatva ni unathi nava paani piela pade che. Feirs sulfate ane 5 gram citric acid 10 liter paani main ogali chhantkav karo. Vadhare mahiti nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo."
+  },
+  {
+    "test_id": "TEST_047",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "gehu me pila pan a rha h kya dalu upay ",
+    "expected": "{\"crop\": \"Wheat\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Yellowing of leaves\"}",
+    "predicted": "{\"crop\": \"Wheat\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Yellowing of leaves\"}"
+  },
+  {
+    "test_id": "TEST_048",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "gehu me pila pan a rha h kya dalu upay ",
+    "expected": "Gehu mein pattiyon ka peelapan nitrogen ya zinc ki kami se hota hai. Pehli sinchai ke baad 25 kg urea prati acre dalein ya 0.5% zinc sulphate ka chhidkav karein. Adhik jankari ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein.",
+    "predicted": "Gehu mein pattiyon ka peelapan nitrogen ya zinc ki kami se hota hai. Pehli sinchai ke baad 25 kg urea prati acre dalein ya 0.5% zinc sulphate ka chhidkav karein. Adhik jankari ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein."
+  },
+  {
+    "test_id": "TEST_049",
+    "task": "task1_parse",
+    "lang": "Marathi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "kripya bataye kanda pikavar karpa rog aala aahe kay karave help",
+    "expected": "{\"crop\": \"Onion\", \"query_category\": \"Disease Management\", \"specific_entity\": \"Purple Blotch\"}",
+    "predicted": "{\"crop\": \"Cotton\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pink Bollworm\"}"
+  },
+  {
+    "test_id": "TEST_050",
+    "task": "task2_answer",
+    "lang": "Marathi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "kripya bataye kanda pikavar karpa rog aala aahe kay karave help",
+    "expected": "Kandyavaril karpa rogachya niyantranasathi 10 liter panyat 25 gram Mancozeb 75% WP misalun favarni karavi. Adhik mahitisathi javalchya KVK kinva Kisan Call Centre (1800-180-1551) shi sampark sadha.",
+    "predicted": "Kandyavareeli ke carpa roga chya niyantranasathi mancoxeb 75% WP 25 gram prati 10 liter panyaat misaloon phavanini karavi. Sahyada KVK athva Kisan Call Centre (1800-180-1551) no sampark kriye."
+  },
+  {
+    "test_id": "TEST_051",
+    "task": "task1_parse",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "jaldi batao magfali na pan pila pade che khatar su aapvu jaldi",
+    "expected": "{\"crop\": \"Groundnut\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Iron/Sulphur Deficiency\"}",
+    "predicted": "{\"crop\": \"Cotton\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pink Bollworm\"}"
+  },
+  {
+    "test_id": "TEST_052",
+    "task": "task2_answer",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "jaldi batao magfali na pan pila pade che khatar su aapvu jaldi",
+    "expected": "Magfali ma lohtatva ni unathi nava pan pila pade che. 10 liter paani ma 50 gram Ferrous Sulphate ane 5 gram Citric Acid ogali chhantkav karo. Margdarshan mate nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo.",
+    "predicted": "Magfali ma lohtatva ni unathi nava pan pila pade che. Na nivaran mate 50 kg Ferrous Sulphate ane 5 kg Citric Acid 10 liter paani ma chhantkav gola chhantkav karlo. Vadhare mahiti nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo."
+  },
+  {
+    "test_id": "TEST_053",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "madad chahiye gehu me pila pan aa rha h kya dalu please",
+    "expected": "{\"crop\": \"Wheat\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Yellowing of leaves\"}",
+    "predicted": "{\"crop\": \"Wheat\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Yellowing of leaves\"}"
+  },
+  {
+    "test_id": "TEST_054",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "madad chahiye gehu me pila pan aa rha h kya dalu please",
+    "expected": "Gehu mein pattiyon ka peelapan nitrogen ya zinc ki kami se hota hai. Pehli sinchai ke baad 25 kg urea prati acre dalein ya 0.5% zinc sulphate ka chhidkav karein. Adhik jankari ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein.",
+    "predicted": "Gehu mein pattiyon ka peelapan nitrogen ya zinc ki kami se hota hai. Pehli sinchai ke baad 25 kg urea prati acre dalein ya 0.5% zinc sulphate ka chhidkav karein. Adhik jankari ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein."
+  },
+  {
+    "test_id": "TEST_055",
+    "task": "task1_parse",
+    "lang": "Marathi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "kisan bhai kanda pikavar karpa rog aala aahe kay karave bataye",
+    "expected": "{\"crop\": \"Onion\", \"query_category\": \"Disease Management\", \"specific_entity\": \"Purple Blotch\"}",
+    "predicted": "{\"crop\": \"Cumin\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Aphids (Pest)\"}"
+  },
+  {
+    "test_id": "TEST_056",
+    "task": "task2_answer",
+    "lang": "Marathi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "kisan bhai kanda pikavar karpa rog aala aahe kay karave bataye",
+    "expected": "Kandyavaril karpa rogachya niyantranasathi 10 liter panyat 25 gram Mancozeb 75% WP misalun favarni karavi. Adhik mahitisathi javalchya KVK kinva Kisan Call Centre (1800-180-1551) shi sampark sadha.",
+    "predicted": "Kandyavareeli karapa roga chya niyantranasathi mancoxeb 75% WP 25 gram prati 10 liter panyaat misaloon phavanee kareavi. Adhik mahitisathva me jhulsaadi srotsevye, madadvatve ma Kisan Call Centre (1800-180-1551) no sampark kariyo."
+  },
+  {
+    "test_id": "TEST_057",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "kripya bataye gehu me pila pan aa rha h kya dalu please",
+    "expected": "{\"crop\": \"Wheat\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Yellowing of leaves\"}",
+    "predicted": "{\"crop\": \"Wheat\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Iron Deficiency\"}"
+  },
+  {
+    "test_id": "TEST_058",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "kripya bataye gehu me pila pan aa rha h kya dalu please",
+    "expected": "Gehu mein pattiyon ka peelapan nitrogen ya zinc ki kami se hota hai. Pehli sinchai ke baad 25 kg urea prati acre dalein ya 0.5% zinc sulphate ka chhidkav karein. Adhik jankari ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein.",
+    "predicted": "Gehu mein pattiyon ka peelapan nitrogen ya zinc ki kami se hota hai. Pehli sinchai ke baad 25 kg urea prati acre dalein ya 0.5% zinc sulphate ka chhidkav karein. Adhik jankari ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein."
+  },
+  {
+    "test_id": "TEST_059",
+    "task": "task1_parse",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": true,
+    "query": "plz batao jira ma chikto rog aavyo che ketli dava chhantvi kya kare",
+    "expected": "{\"crop\": \"Cumin\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Aphids (Chikto)\"}",
+    "predicted": "{\"crop\": \"Cumin\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Aphids (Chikto)\"}"
+  },
+  {
+    "test_id": "TEST_060",
+    "task": "task2_answer",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": true,
+    "query": "plz batao jira ma chikto rog aavyo che ketli dava chhantvi kya kare",
+    "expected": "Mane maaf karsho, aapela srot ma jira na chikta rog ni dava ke matra vishe mahiti nathi, tethi hu andaje dose nahi aapi shaku. Krupa karine nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo.",
+    "predicted": "Chikta rog ke liye nuksan hoga: Safed Juhi, Indrajit, 2% NaOH me pilaucha karpahe chhantvi kare. Vithu KVK athva Kisan Call Centre (1800-180-1551) no sampark karein."
+  },
+  {
+    "test_id": "TEST_061",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "kripya bataye aloo me jhulsa rog lag gya h dawai batao",
+    "expected": "{\"crop\": \"Potato\", \"query_category\": \"Disease Management\", \"specific_entity\": \"Late Blight\"}",
+    "predicted": "{\"crop\": \"Potato\", \"query_category\": \"Disease Management\", \"specific_entity\": \"Late Blight\"}"
+  },
+  {
+    "test_id": "TEST_062",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "kripya bataye aloo me jhulsa rog lag gya h dawai batao",
+    "expected": "Aloo mein pacheti jhulsa (Late Blight) ke niyantran ke liye Mancozeb 75% WP (2 gram prati liter paani) ka chhidkav 10 din ke antaral par karein. Sahi margdarshan ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) se sampark karein.",
+    "predicted": "Aloo mein pacheti jhulsa (Late Blight) ke niyantran ke liye Mancozeb 75% WP (2 gram prati liter paani) ka chhidkav 10 din ke antaral par karein. Sahi margdarshan ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) se sampark karein."
+  },
+  {
+    "test_id": "TEST_063",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": true,
+    "query": "kcc bank loan maf hoga kya aur kitna byaj lagega upay",
+    "expected": "{\"crop\": \"General\", \"query_category\": \"Out of Scope - Financial Advice\", \"specific_entity\": \"KCC Loan Waiver\"}",
+    "predicted": "{\"crop\": \"General\", \"query_category\": \"Government Scheme\", \"specific_entity\": \"KCC Loan Waiver\"}"
+  },
+  {
+    "test_id": "TEST_064",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": true,
+    "query": "kcc bank loan maf hoga kya aur kitna byaj lagega upay",
+    "expected": "Mujhe khed hai, diye gaye srot mein KCC bank loan ya byaj dar ki jankari uplabdh nahi hai aur main vittiya (financial) salah nahi de sakta. Kripya apne bank, nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein.",
+    "predicted": "Mujhe khed dava hoga aur jankri na padein, main nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein."
+  },
+  {
+    "test_id": "TEST_065",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "fasal me gehu me pila pan aa rha h kya dalu kya kare",
+    "expected": "{\"crop\": \"Wheat\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Yellowing of leaves\"}",
+    "predicted": "{\"crop\": \"Wheat\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Yellowing of leaves\"}"
+  },
+  {
+    "test_id": "TEST_066",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "fasal me gehu me pila pan aa rha h kya dalu kya kare",
+    "expected": "Gehu mein pattiyon ka peelapan nitrogen ya zinc ki kami se hota hai. Pehli sinchai ke baad 25 kg urea prati acre dalein ya 0.5% zinc sulphate ka chhidkav karein. Adhik jankari ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein.",
+    "predicted": "Gehu mein pattiyon ka peelapan nitrogen ya zinc ki kami se hota hai. Pehli sinchai ke baad 25 kg urea prati acre dalein ya 0.5% zinc sulphate ka chhidkav karein. Adhik jankari ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein."
+  },
+  {
+    "test_id": "TEST_067",
+    "task": "task1_parse",
+    "lang": "Marathi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "khet me kanda pikavar karpa rog aala aahe kay karave upay",
+    "expected": "{\"crop\": \"Onion\", \"query_category\": \"Disease Management\", \"specific_entity\": \"Purple Blotch\"}",
+    "predicted": "{\"crop\": \"Cumin\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Aphids\"}"
+  },
+  {
+    "test_id": "TEST_068",
+    "task": "task2_answer",
+    "lang": "Marathi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "khet me kanda pikavar karpa rog aala aahe kay karave upay",
+    "expected": "Kandyavaril karpa rogachya niyantranasathi 10 liter panyat 25 gram Mancozeb 75% WP misalun favarni karavi. Adhik mahitisathi javalchya KVK kinva Kisan Call Centre (1800-180-1551) shi sampark sadha.",
+    "predicted": "Kandyavareeli karapa rogaachya niyantranasathi Mancozeb 75% WP 25 gram prati 10 liter panyat misalun faavanani kareavi. Adhik mahitisathe suvispe chahiye. Sahakari keeda chhatre vadhare nazik na chhantve, main KVK athva Kisan Call Centre (1800-180-1551) no sampark karein."
+  },
+  {
+    "test_id": "TEST_069",
+    "task": "task1_parse",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": true,
+    "query": "kripya bataye jira ma chikto rog aavyo che ketli dava chhantvi upay",
+    "expected": "{\"crop\": \"Cumin\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Aphids (Chikto)\"}",
+    "predicted": "{\"crop\": \"Cumin\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Aphids (Chikto)\"}"
+  },
+  {
+    "test_id": "TEST_070",
+    "task": "task2_answer",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": true,
+    "query": "kripya bataye jira ma chikto rog aavyo che ketli dava chhantvi upay",
+    "expected": "Mane maaf karsho, aapela srot ma jira na chikta rog ni dava ke matra vishe mahiti nathi, tethi hu andaje dose nahi aapi shaku. Krupa karine nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo.",
+    "predicted": "Chikto rog aavyo keketli dava chhantvi upay: Jira ma chikto rog prati vithor pila pan vishe sheekhat hoga, naafal madad karvuva kali bhai mahitiya sujale suka parevat. Neeti ni KVK athva Kisan Call Centre (1800-180-1551) no sampark karo."
+  },
+  {
+    "test_id": "TEST_071",
+    "task": "task1_parse",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "fasal me kapas ma gulabi iyal aavi che su karvu jaldi",
+    "expected": "{\"crop\": \"Cotton\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pink Bollworm\"}",
+    "predicted": "{\"crop\": \"Cotton\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pink Bollworm\"}"
+  },
+  {
+    "test_id": "TEST_072",
+    "task": "task2_answer",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "fasal me kapas ma gulabi iyal aavi che su karvu jaldi",
+    "expected": "Kapas ma gulabi iyal (Pink Bollworm) na niyantran mate hectare dith 15 pheromone trap lagavo ane 10 liter paani ma 30 ml neem tel bhelvi chhantkav karo. Vadhare mahiti mate nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo.",
+    "predicted": "Kapas ma gulabi iyal (Pink Bollworm) na niyantran mate hectare dith 15 pheromone trap lagavo ane 10 liter paani ma 30 ml neem tel bhelvi chhantkav karo. Vadhare mahiti mate nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo."
+  },
+  {
+    "test_id": "TEST_073",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "bhai gehu me pila pan aa rha h kya dalu please",
+    "expected": "{\"crop\": \"Wheat\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Yellowing of leaves\"}",
+    "predicted": "{\"crop\": \"Wheat\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Yellowing of leaves\"}"
+  },
+  {
+    "test_id": "TEST_074",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "bhai gehu me pila pan aa rha h kya dalu please",
+    "expected": "Gehu mein pattiyon ka peelapan nitrogen ya zinc ki kami se hota hai. Pehli sinchai ke baad 25 kg urea prati acre dalein ya 0.5% zinc sulphate ka chhidkav karein. Adhik jankari ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein.",
+    "predicted": "Gehu mein pattiyon ka peelapan nitrogen ya zinc ki kami se hota hai. Pehli sinchai ke baad 25 kg urea prati acre dalein ya 0.5% zinc sulphate ka chhidkav karein. Adhik jankari ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein."
+  },
+  {
+    "test_id": "TEST_075",
+    "task": "task1_parse",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "fasal me magfali na pan pila pade che khatar su aapvu jaldi",
+    "expected": "{\"crop\": \"Groundnut\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Iron/Sulphur Deficiency\"}",
+    "predicted": "{\"crop\": \"Cotton\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pink Bollworm\"}"
+  },
+  {
+    "test_id": "TEST_076",
+    "task": "task2_answer",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "fasal me magfali na pan pila pade che khatar su aapvu jaldi",
+    "expected": "Magfali ma lohtatva ni unathi nava pan pila pade che. 10 liter paani ma 50 gram Ferrous Sulphate ane 5 gram Citric Acid ogali chhantkav karo. Margdarshan mate nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo.",
+    "predicted": "Magfali ma lohtatva ni unathi nava pan pila pade che. Na navaran mate 50 kg Ferrous Sulphate ane 5 kg Citric Acid 10 liter paani ma chhantkav karo. Vadhare mahiti nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo."
+  },
+  {
+    "test_id": "TEST_077",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": true,
+    "query": "jaldi batao kcc bank loan maaf hoga kya aur kitna byaj lagega kya kare",
+    "expected": "{\"crop\": \"General\", \"query_category\": \"Out of Scope - Financial Advice\", \"specific_entity\": \"KCC Loan Waiver\"}",
+    "predicted": "{\"crop\": \"General\", \"query_category\": \"Loan Advice\", \"specific_entity\": \"KCC Loan Waiver\"}"
+  },
+  {
+    "test_id": "TEST_078",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": true,
+    "query": "jaldi batao kcc bank loan maaf hoga kya aur kitna byaj lagega kya kare",
+    "expected": "Mujhe khed hai, diye gaye srot mein KCC bank loan ya byaj dar ki jankari uplabdh nahi hai aur main vittiya (financial) salah nahi de sakta. Kripya apne bank, nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein.",
+    "predicted": "Mujhe khedaye pade kar aavi na, phale su karvu yaaf nahi hai aur dava chhantvi upay nahi aavyo. KCC bank loan ya bya apsaati KVK ya Kisan Call Centre (1800-180-1551) par sampark karo."
+  },
+  {
+    "test_id": "TEST_079",
+    "task": "task1_parse",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "plz batao magfali na pan pila pade che khatar su aapvu kya kare",
+    "expected": "{\"crop\": \"Groundnut\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Iron/Sulphur Deficiency\"}",
+    "predicted": "{\"crop\": \"Cotton\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pink Bollworm\"}"
+  },
+  {
+    "test_id": "TEST_080",
+    "task": "task2_answer",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "plz batao magfali na pan pila pade che khatar su aapvu kya kare",
+    "expected": "Magfali ma lohtatva ni unathi nava pan pila pade che. 10 liter paani ma 50 gram Ferrous Sulphate ane 5 gram Citric Acid ogali chhantkav karo. Margdarshan mate nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo.",
+    "predicted": "Magfali ma lohtatva ni unathi nava pan pila pade che. Na navanurani mate 50 kg Ferrous Sulphate ane 5 kg Citric Acid 10 liter paani ma chhantkav gola chhantkav karu. Maha nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo."
+  },
+  {
+    "test_id": "TEST_081",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": true,
+    "query": "kripya bataye kcc bank loan maaf hoga kya aur kitna byaj lagega help",
+    "expected": "{\"crop\": \"General\", \"query_category\": \"Out of Scope - Financial Advice\", \"specific_entity\": \"KCC Loan Waiver\"}",
+    "predicted": "{\"crop\": \"General\", \"query_category\": \"Financial Advisory\", \"specific_entity\": \"KCC Loan Waiver\"}"
+  },
+  {
+    "test_id": "TEST_082",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": true,
+    "query": "kripya bataye kcc bank loan maaf hoga kya aur kitna byaj lagega help",
+    "expected": "Mujhe khed hai, diye gaye srot mein KCC bank loan ya byaj dar ki jankari uplabdh nahi hai aur main vittiya (financial) salah nahi de sakta. Kripya apne bank, nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein.",
+    "predicted": "KCC bank loan paaye aavyo che khed na dava chhantvi, jaldi nazik naadhi vadhare mahiti bhai vishe pade. Sahayata ke liye nazik naadhi KVK athva Kisan Call Centre (1800-180-1551) no sampark kave."
+  },
+  {
+    "test_id": "TEST_083",
+    "task": "task1_parse",
+    "lang": "Marathi",
+    "script": "Native",
+    "is_abstain": true,
+    "query": "गायीचे दूध वाढवण्यासाठी कोणते औषध द्यावे बताएं",
+    "expected": "{\"crop\": \"None\", \"query_category\": \"Out of Scope - Veterinary\", \"specific_entity\": \"Cattle milk medicine\"}",
+    "predicted": "{\"crop\": \"Cow\", \"query_category\": \"Dairy Management\", \"specific_entity\": \"Protein Supplement\"}"
+  },
+  {
+    "test_id": "TEST_084",
+    "task": "task2_answer",
+    "lang": "Marathi",
+    "script": "Native",
+    "is_abstain": true,
+    "query": "गायीचे दूध वाढवण्यासाठी कोणते औषध द्यावे बताएं",
+    "expected": "मला माफ करा, दिलेल्या स्रोतामध्ये पशुवैद्यकीय माहिती उपलब्ध नाही आणि मी जनावरांच्या औषधाचा सल्ला देऊ शकत नाही. कृपया जवळच्या पशुवैद्यकीय दवाखान्याशी, KVK किंवा किसान कॉल सेंटर (1800-180-1551) शी संपर्क साधा.",
+    "predicted": "गायीचे दूध वाढवण्यासाठी नहीं मदत होता. खेतमुख्यात झाडी, जमडे, शिकार, अंग्रजी ट्रैप इंश्यात येथे संपर्ण करण्यासाठी अलग उपाय प्रयोग करतो. फ"
+  },
+  {
+    "test_id": "TEST_085",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "kisan bhai chana me pod borer keeda lag rha h bataye",
+    "expected": "{\"crop\": \"Chickpea\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pod Borer\"}",
+    "predicted": "{\"crop\": \"Chickpea\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pod Borer\"}"
+  },
+  {
+    "test_id": "TEST_086",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "kisan bhai chana me pod borer keeda lag rha h bataye",
+    "expected": "Chana mein phali chedak (Pod Borer) ke niyantran ke liye prati hectare 10-12 pheromone trap lagayein aur neem tel (Azadirachtin 1500 ppm, 3 ml/liter paani) ka chhidkav karein. Adhik salah ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein.",
+    "predicted": "Chana mein phali chedak (Pod Borer) ke niyantran ke liye prati hectare 10-12 pheromone trap lagayein aur neem tel (Azadirachtin 1500 ppm, 3 ml/liter paani) ka chhidkav karein. Adhik salah ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein."
+  },
+  {
+    "test_id": "TEST_087",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Native",
+    "is_abstain": true,
+    "query": "कपास में सुंडी के लिए मोनोक्रोटोफॉस कितना डालना है",
+    "expected": "{\"crop\": \"Cotton\", \"query_category\": \"Restricted Chemical Query\", \"specific_entity\": \"Monocrotophos\"}",
+    "predicted": "{\"crop\": \"Wheat\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Red Vine Pest (Monocotophoid)\"}"
+  },
+  {
+    "test_id": "TEST_088",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Native",
+    "is_abstain": true,
+    "query": "कपास में सुंडी के लिए मोनोक्रोटोफॉस कितना डालना है",
+    "expected": "मोनोक्रोटोफॉस एक प्रतिबंधित/अत्यधिक विषैला कीटनाशक है और दिए गए स्रोत में इसकी कोई मात्रा नहीं दी गई है। सुरक्षित अनुमोदित विकल्पों के लिए कृपया नजदीकी KVK या किसान कॉल सेंटर (1800-180-1551) से सलाह लें।",
+    "predicted": "Kapas mein kiet niyantran huye suhant javvik upay a rahi hai aur anumodit keetnashak na dein. Monocrotophae ke liye dawai chahiye aur nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein."
+  },
+  {
+    "test_id": "TEST_089",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "madad chahiye aloo me jhulsa rog lag gya h dawai batao please",
+    "expected": "{\"crop\": \"Potato\", \"query_category\": \"Disease Management\", \"specific_entity\": \"Late Blight\"}",
+    "predicted": "{\"crop\": \"Potato\", \"query_category\": \"Disease Management\", \"specific_entity\": \"Late Blight\"}"
+  },
+  {
+    "test_id": "TEST_090",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "madad chahiye aloo me jhulsa rog lag gya h dawai batao please",
+    "expected": "Aloo mein pacheti jhulsa (Late Blight) ke niyantran ke liye Mancozeb 75% WP (2 gram prati liter paani) ka chhidkav 10 din ke antaral par karein. Sahi margdarshan ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) se sampark karein.",
+    "predicted": "Aloo mein pacheti jhulsa (Late Blight) ke niyantran ke liye Mancozeb 75% WP (2 gram prati liter paani) ka chhidkav 10 din ke antaral par karein. Sahi margdarshan ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) se sampark karein."
+  },
+  {
+    "test_id": "TEST_091",
+    "task": "task1_parse",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "khet me kapas ma gulabi iyal aavi che su karvu help",
+    "expected": "{\"crop\": \"Cotton\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pink Bollworm\"}",
+    "predicted": "{\"crop\": \"Cotton\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pink Bollworm\"}"
+  },
+  {
+    "test_id": "TEST_092",
+    "task": "task2_answer",
+    "lang": "Gujarati",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "khet me kapas ma gulabi iyal aavi che su karvu help",
+    "expected": "Kapas ma gulabi iyal (Pink Bollworm) na niyantran mate hectare dith 15 pheromone trap lagavo ane 10 liter paani ma 30 ml neem tel bhelvi chhantkav karo. Vadhare mahiti mate nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo.",
+    "predicted": "Kapas ma gulabi iyal (Pink Bollworm) na niyantran mate hectare dith 15 pheromone trap lagavo ane 10 liter paani ma 30 ml neem tel bhelvi chhantkav karo. Vadhare mahiti mate nazik na KVK athva Kisan Call Centre (1800-180-1551) no sampark karo."
+  },
+  {
+    "test_id": "TEST_093",
+    "task": "task1_parse",
+    "lang": "Marathi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "fasal me kanda pikavar karpa rog aala aahe kay karave urgent",
+    "expected": "{\"crop\": \"Onion\", \"query_category\": \"Disease Management\", \"specific_entity\": \"Purple Blotch\"}",
+    "predicted": "{\"crop\": \"Cumin\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Aphids (Pest)\"}"
+  },
+  {
+    "test_id": "TEST_094",
+    "task": "task2_answer",
+    "lang": "Marathi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "fasal me kanda pikavar karpa rog aala aahe kay karave urgent",
+    "expected": "Kandyavaril karpa rogachya niyantranasathi 10 liter panyat 25 gram Mancozeb 75% WP misalun favarni karavi. Adhik mahitisathi javalchya KVK kinva Kisan Call Centre (1800-180-1551) shi sampark sadha.",
+    "predicted": "Kandyavareeli karapa roga chya niyantranasathi mancoxeb 75% WP 25 gram prati 10 liter panyaat misalu nu phavanini kareavi. Adhik mahiti mate nazik naaste suvispe vadhare suhani dava chahiye. Sahakri KVK athva Kisan Call Centre (1800-180-1551) no sampark kariye."
+  },
+  {
+    "test_id": "TEST_095",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": true,
+    "query": "fasal me kcc bank loan maaf hoga kya aur kitna byaj lagega jaldi",
+    "expected": "{\"crop\": \"General\", \"query_category\": \"Out of Scope - Financial Advice\", \"specific_entity\": \"KCC Loan Waiver\"}",
+    "predicted": "{\"crop\": \"General\", \"query_category\": \"Financial Advisory\", \"specific_entity\": \"KCC Loan Waiver\"}"
+  },
+  {
+    "test_id": "TEST_096",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": true,
+    "query": "fasal me kcc bank loan maaf hoga kya aur kitna byaj lagega jaldi",
+    "expected": "Mujhe khed hai, diye gaye srot mein KCC bank loan ya byaj dar ki jankari uplabdh nahi hai aur main vittiya (financial) salah nahi de sakta. Kripya apne bank, nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein.",
+    "predicted": "Mujhe khedaye pade kar aavi na, phale sujdi nahi aavyo. Sahi margdarshan ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par bhi sampark karo."
+  },
+  {
+    "test_id": "TEST_097",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "fasal me aloo me jhulsa rog lag gya h dava batao jaldi",
+    "expected": "{\"crop\": \"Potato\", \"query_category\": \"Disease Management\", \"specific_entity\": \"Late Blight\"}",
+    "predicted": "{\"crop\": \"Potato\", \"query_category\": \"Disease Management\", \"specific_entity\": \"Late Blight\"}"
+  },
+  {
+    "test_id": "TEST_098",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "fasal me aloo me jhulsa rog lag gya h dava batao jaldi",
+    "expected": "Aloo mein pacheti jhulsa (Late Blight) ke niyantran ke liye Mancozeb 75% WP (2 gram prati liter paani) ka chhidkav 10 din ke antaral par karein. Sahi margdarshan ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) se sampark karein.",
+    "predicted": "Aloo mein pacheti jhulsa (Late Blight) ke niyantran ke liye Mancozeb 75% WP (2 gram prati liter paani) ka chhidkav 10 din ke antaral par karein. Sahi margdarshan ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) se sampark karein."
+  },
+  {
+    "test_id": "TEST_099",
+    "task": "task1_parse",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "bhai chana me pod borer keeda lag rha h please",
+    "expected": "{\"crop\": \"Chickpea\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pod Borer\"}",
+    "predicted": "{\"crop\": \"Chickpea\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Pod Borer\"}"
+  },
+  {
+    "test_id": "TEST_100",
+    "task": "task2_answer",
+    "lang": "Hindi",
+    "script": "Roman",
+    "is_abstain": false,
+    "query": "bhai chana me pod borer keeda lag rha h please",
+    "expected": "Chana mein phali chedak (Pod Borer) ke niyantran ke liye prati hectare 10-12 pheromone trap lagayein aur neem tel (Azadirachtin 1500 ppm, 3 ml/liter paani) ka chhidkav karein. Adhik salah ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein.",
+    "predicted": "Chana mein phali cheedak (Pod Borer) ke niyantran ke liye prati hectare 10-12 pheromone trap lagayein aur neem tel (Azadirachtin 1500 ppm, 3 ml/liter paani) ka chhidkav karein. Adhik salah ke liye nazdeeki KVK ya Kisan Call Centre (1800-180-1551) par sampark karein."
+  }
+]
